@@ -1,0 +1,2 @@
+# Bu proje sadece Python standart kütüphanelerini kullanır.
+# Harici bir bağımlılık (dependency) gerekmez.
